@@ -1,0 +1,142 @@
+/* ============================================================
+   ARCANUM SOLAR — Design Tokens
+   Fuente de verdad visual. No modificar valores sin actualizar
+   specs/02-design-tokens.md primero.
+   Última actualización: 29/04/2026
+   ============================================================ */
+
+/* Fuentes locales */
+@font-face {
+  font-family: 'TT Ramillas';
+  src: url('../../assets/brand/fonts/TT Ramillas Trial Variable Roman.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Ramillas';
+  src: url('../../assets/brand/fonts/TT Ramillas Trial Variable Italic.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  src: url('../../assets/brand/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  src: url('../../assets/brand/fonts/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Parslay';
+  src: url('../../assets/brand/fonts/Parslay.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Higuen Serif';
+  src: url('../../assets/brand/fonts/Higuen Serif.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ============================================================
+   ROOT TOKENS
+   ============================================================ */
+
+:root {
+
+  /* ----------------------------------------------------------
+     COLOR — Herbolaria Sagrada (Verde & Rojo)
+     ---------------------------------------------------------- */
+  --color-green-50:  #F1F6F2;
+  --color-green-100: #D0E1D4;
+  --color-green-300: #A3C1AA;
+  --color-green-500: #7A9461;
+  --color-green-700: #566A45;
+  --color-green-900: #2D3E2F;
+
+  --color-red-50:  #FEF5F5;
+  --color-red-100: #FCE8E8;
+  --color-red-300: #E89B9B;
+  --color-red-500: #A52A2A;
+  --color-red-700: #7D2020;
+  --color-red-900: #4F1414;
+
+  /* ----------------------------------------------------------
+     COLOR — Astrología y Navegación (Azul Celestial)
+     ---------------------------------------------------------- */
+  --color-blue-50:  #F0F9FF;
+  --color-blue-100: #E0F2F7;
+  --color-blue-300: #A5D8EB;
+  --color-blue-500: #4A90E2;
+  --color-blue-700: #2C5A8E;
+  --color-blue-950: #1B2B41;
+
+  /* ----------------------------------------------------------
+     COLOR — Sanación Cuántica (Dorado & Blanco Malla)
+     ---------------------------------------------------------- */
+  --color-gold-50:  #FFFDE7;
+  --color-gold-100: #FFF9C4;
+  --color-gold-300: #F9E79F;
+  --color-gold-500: #D4AF37;
+  --color-gold-700: #A6892C;
+  --color-gold-950: #7D6608;
+
+  /* ----------------------------------------------------------
+     COLOR — Neutros
+     ---------------------------------------------------------- */
+  --color-paper: #FFFDE7;   /* Fondo base — papel crema */
+  --color-ink:   #1A1A1A;   /* Texto principal */
+
+  /* ----------------------------------------------------------
+     TIPOGRAFÍA — Familias
+     ---------------------------------------------------------- */
+  --font-display: 'TT Ramillas', serif;
+  --font-body:    'Inter Variable', sans-serif;
+  --font-accent:  'Parslay', cursive;
+  --font-sub:     'Higuen Serif', serif;
+
+  /* ----------------------------------------------------------
+     TIPOGRAFÍA — Escala
+     ---------------------------------------------------------- */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-lg:   18px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  48px;
+  --text-hero: 64px;
+
+  /* ----------------------------------------------------------
+     SOMBRAS
+     REGLA: Nunca #000000. Usar sombra del área activa.
+     ---------------------------------------------------------- */
+  --shadow-herbolaria: 0 4px 16px rgba(45, 62, 47, 0.15);
+  --shadow-astrologia: 0 4px 16px rgba(27, 43, 65, 0.15);
+  --shadow-cuantica:   0 4px 16px rgba(125, 102, 8, 0.15);
+  --shadow-bloom:      0 0 32px rgba(212, 175, 55, 0.20);
+
+}
+
+/* ============================================================
+   BASE GLOBAL
+   ============================================================ */
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}

@@ -47,8 +47,8 @@ fuente de verdad para color, tipografía y sombras en todo el proyecto.
 
 | Token | Valor | Uso |
 |-------|-------|-----|
-| --color-paper    | #FFFDE7 | Fondo base — papel crema |
-| --color-ink      | #1A1A1A | Texto principal (no negro puro) |
+| --color-canvas-warm-base | #FAF8F5 | Fondo base — papel crema |
+| --color-ink-primary-indigo | #0A1D37 | Texto principal (no negro puro) |
 
 ---
 
@@ -94,4 +94,4 @@ fuente de verdad para color, tipografía y sombras en todo el proyecto.
 - [ ] Todas las variables CSS definidas bajo :root
 - [ ] Las fuentes apuntan a los archivos en assets/brand/fonts/
 - [ ] No existe ningún valor #000000 ni #ffffff puro en el proyecto
-- [ ] El fondo base --color-paper está aplicado en el body
+- [ ] El fondo base --color-canvas-warm-base está aplicado en el body.

@@ -22,7 +22,7 @@
 
 ## Reglas de diseño inamovibles
 
-1. **Fondo base siempre:** `--color-paper` (`#FFFDE7`) — nunca blanco puro, nunca negro
+1. **Fondo base siempre:** `--color-canvas-warm-base` (`#FAF8F5`) — nunca blanco puro, nunca negro
 2. **Sombras:** NUNCA `#000000` — usar siempre `--shadow-astrologia`
 3. **Parslay:** máximo 3 palabras en cualquier contexto, nunca en párrafos
 4. **Paleta única de marca:** todo el proyecto usa la paleta cálida definida en arcanum-solar-design-tokens-final.md (crema/dorado/índigo) — no introducir colores ad-hoc ni reintroducir el azul celestial ni las paletas descartadas (Herbolaria/Cuántica).

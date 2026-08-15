@@ -17,10 +17,10 @@
 **Técnica:** Delineado nítido a mano (Ink Line) + Lavados de acuarela orgánica
 **Acabado:** Tacto de papel de arte antiguo (crema), acojinado y humano
 **Aura:** Resplandor difuso (Bloom) que emana desde detrás de símbolos nítidos
-**Fondo base:** Papel crema — NUNCA blanco puro, NUNCA negro
+**Fondo base:** #FAF8F5 (canvas/warm-base, paleta cálida) — NUNCA blanco puro, NUNCA negro
 **Sombras:** NUNCA usar #000000 — usar siempre la sombra de la paleta del área activa
 
-### Área Visual — Astrología y Navegación (Azul Celestial)
+### Área Visual — Astrología y Navegación (Paleta Cálida)
 Estilo: Infografía estadística mística. Cartas astrales y mapas de navegación.
 - Valores de color: ver `arcanum-solar-design-tokens-final.md` (fuente de verdad de color, paleta cálida crema/dorado/índigo)
 

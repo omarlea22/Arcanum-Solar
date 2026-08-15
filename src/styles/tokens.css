@@ -69,12 +69,6 @@
   --color-gold-deep-shadow:      #8E6B23;
 
   /* ----------------------------------------------------------
-     COLOR — Neutros
-     ---------------------------------------------------------- */
-  --color-paper: #FFFDE7;   /* Fondo base — papel crema */
-  --color-ink:   #1A1A1A;   /* Texto principal */
-
-  /* ----------------------------------------------------------
      TIPOGRAFÍA — Familias
      ---------------------------------------------------------- */
   --font-display: 'TT Ramillas', serif;
@@ -108,8 +102,8 @@
    ============================================================ */
 
 body {
-  background-color: var(--color-paper);
-  color: var(--color-ink);
+  background-color: var(--color-canvas-warm-base);
+  color: var(--color-ink-primary-indigo);
   font-family: var(--font-body);
   font-size: var(--text-base);
   line-height: 1.6;

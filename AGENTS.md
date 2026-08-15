@@ -17,6 +17,6 @@
 ## Design System
 - Colors only via CSS variables from `src/styles/tokens.css`
 - Never use raw hex values in components
-- Background base: always `--color-paper`, never white or black
+- Background base: always `--color-canvas-warm-base`, never white or black
 - Shadows: use `--shadow-astrologia` (never `#000000`)
-- Single unified brand palette (Astrología) — no legacy Herbolaria/Cuántica tokens in new code
+- Single unified brand palette — the warm palette (crema/dorado/índigo) defined in `arcanum-solar-design-tokens-final.md`. "Astrología" is the product vertical, not the color system name — no legacy Herbolaria/Cuántica tokens in new code

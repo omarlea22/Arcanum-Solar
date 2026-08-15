@@ -55,14 +55,18 @@
 :root {
 
   /* ----------------------------------------------------------
-     COLOR — Astrología y Navegación (Azul Celestial)
+     COLOR — Paleta cálida (crema/dorado/índigo)
+     Ver arcanum-solar-design-tokens-final.md — fuente de verdad
      ---------------------------------------------------------- */
-  --color-blue-50:  #F0F9FF;
-  --color-blue-100: #E0F2F7;
-  --color-blue-300: #A5D8EB;
-  --color-blue-500: #4A90E2;
-  --color-blue-700: #2C5A8E;
-  --color-blue-950: #1B2B41;
+  --color-canvas-warm-base:      #FAF8F5;
+  --color-canvas-paper-overlay:  #F2ECE1;
+  --color-ink-primary-indigo:    #0A1D37;
+  --color-ink-secondary-slate:   #2C405E;
+  --color-ink-muted-blue:        #5B7394;
+  --color-border-subtle-gold:    #D8BF88;
+  --color-gold-light-beam:       #F5E5C9;
+  --color-gold-mid-satin:        #C5A059;
+  --color-gold-deep-shadow:      #8E6B23;
 
   /* ----------------------------------------------------------
      COLOR — Neutros
@@ -94,7 +98,7 @@
      SOMBRAS
      REGLA: Nunca #000000. Usar sombra del área activa.
      ---------------------------------------------------------- */
-  --shadow-astrologia: 0 4px 16px rgba(27, 43, 65, 0.15);
+  --shadow-astrologia: 0 4px 16px rgba(10, 29, 55, 0.15); /* PENDIENTE: rgb derivado de #0A1D37 (ink/primary-indigo), opacidad/blur sin validar contra la referencia visual */
   --shadow-bloom:      0 0 32px rgba(212, 175, 55, 0.20);
 
 }

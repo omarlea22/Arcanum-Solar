@@ -15,16 +15,33 @@ fuente de verdad para color, tipografía y sombras en todo el proyecto.
 
 ## Tokens de Color
 
-### 🧭 Astrología (Azul Celestial)
+### 🌅 Paleta Cálida (Crema / Dorado / Índigo)
+
+> Fuente de verdad: `arcanum-solar-design-tokens-final.md`
 
 | Token | Valor | Uso |
 |-------|-------|-----|
-| --color-blue-50  | #F0F9FF | Bruma estelar |
-| --color-blue-100 | #E0F2F7 | Acuarela cielos diurnos |
-| --color-blue-300 | #A5D8EB | Mar en calma |
-| --color-blue-500 | #4A90E2 | **Color base** |
-| --color-blue-700 | #2C5A8E | Sombras profundidad marina |
-| --color-blue-950 | #1B2B41 | El Abismo, tinta glifos |
+| --color-canvas-warm-base     | #FAF8F5 | Fondo base cálido tipo papel editorial |
+| --color-canvas-paper-overlay | #F2ECE1 | Superficie de tarjetas y contenedores |
+| --color-ink-primary-indigo   | #0A1D37 | Títulos, texto CTA sobre dorado |
+| --color-ink-secondary-slate  | #2C405E | Texto secundario, subtítulos |
+| --color-ink-muted-blue       | #5B7394 | Metadatos, captions, notas al pie |
+| --color-border-subtle-gold   | #D8BF88 | Borde fino 0.5–1px, geometría sagrada |
+| --color-gold-light-beam      | #F5E5C9 | Punto de luz alta |
+| --color-gold-mid-satin       | #C5A059 | Tono medio, oro viejo |
+| --color-gold-deep-shadow     | #8E6B23 | Sombra profunda, volumen metálico |
+
+#### Tokens Semánticos
+
+| Token | Alias de | Hex resuelto |
+|-------|----------|--------------|
+| surface/page    | canvas/warm-base     | #FAF8F5 |
+| surface/card    | canvas/paper-overlay | #F2ECE1 |
+| text/primary    | ink/primary-indigo   | #0A1D37 |
+| text/secondary  | ink/secondary-slate  | #2C405E |
+| text/muted      | ink/muted-blue       | #5B7394 |
+| border/sacred   | border/subtle-gold   | #D8BF88 |
+| text/on-gold    | ink/primary-indigo   | #0A1D37 |
 
 ### Fondo y Neutros
 

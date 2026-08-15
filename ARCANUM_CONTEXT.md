@@ -22,7 +22,7 @@
 
 ### Área Visual — Astrología y Navegación (Azul Celestial)
 Estilo: Infografía estadística mística. Cartas astrales y mapas de navegación.
-- blue-500 base: #4A90E2 | blue-950 sombra: #1B2B41 | blue-100 luz: #E0F2F7
+- Valores de color: ver `arcanum-solar-design-tokens-final.md` (fuente de verdad de color, paleta cálida crema/dorado/índigo)
 
 ### Tipografía Oficial
 
@@ -71,7 +71,7 @@ Estilo: Infografía estadística mística. Cartas astrales y mapas de navegació
 - 8 variantes aprobadas el 29/04/2026
 - Composición: símbolo solar + ARCANUM SOLAR en TT Ramillas MAYÚSCULAS + doble línea separadora
 - Fondo base oficial: #FFFDE7 (papel crema) — presente en 6 de 8 variantes
-- La excepción de fondo oscuro vigente: Abismo #1B2B41 (Astrología nocturna). Cosmos #0D1117 (ex-Cuántica) queda documentado en `logo-variants-guide.md` como `Arcanum_Solar_Cosmos`, sin vertical de producto asociada.
+- Sin excepción de fondo oscuro — un único canvas claro (#FAF8F5) para todo el proyecto. (Decisión revertida el 2026-08-15: se había considerado mantener Abismo #1B2B41, se descartó tras revisar la referencia visual de marca.)
 - TT Ramillas Initials: reservada para contenido premium/especial dentro de Astrología — caso de uso específico aún sin definir. NUNCA en el logo.
 
 ### Estado real de assets (actualizado 2026-08-14)

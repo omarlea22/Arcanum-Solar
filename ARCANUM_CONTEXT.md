@@ -7,7 +7,7 @@
 ## 1. Visión y Propósito
 
 **Marca:** Arcanum Solar
-**Misión:** Portal de autoconocimiento que fusiona Astrología, Tarot y Sanación Cuántica bajo la guía de Hasmalion.
+**Misión:** Portal de autoconocimiento centrado en Astrología, bajo la guía de Hasmalion.
 **Filosofía:** Mediumnidad de Irradiación — Ser un faro de luz soberano, no una esponja emocional.
 
 ---
@@ -20,20 +20,9 @@
 **Fondo base:** Papel crema — NUNCA blanco puro, NUNCA negro
 **Sombras:** NUNCA usar #000000 — usar siempre la sombra de la paleta del área activa
 
-### Las Tres Áreas Visuales
-
-**🌿 Herbolaria Sagrada (Verde & Rojo Corazón)**
-Estilo: Ilustración tipo Agrippa. Verde = estructura, Rojo = vitalidad.
-- green-500 base: #7A9461 | green-900 sombra: #2D3E2F | green-100 luz: #D0E1D4
-- red-500 base: #A52A2A | red-900 sombra: #4F1414
-
-**🧭 Astrología y Navegación (Azul Celestial)**
+### Área Visual — Astrología y Navegación (Azul Celestial)
 Estilo: Infografía estadística mística. Cartas astrales y mapas de navegación.
 - blue-500 base: #4A90E2 | blue-950 sombra: #1B2B41 | blue-100 luz: #E0F2F7
-
-**🕸️ Sanación Cuántica (Dorado & Blanco Malla)**
-Estilo: Neural-Cosmos. Red de hilos dorados sobre papel crema. SIN azul en esta área.
-- gold-500 base: #D4AF37 | gold-950 sombra: #7D6608 | gold-50 luz: #FFFDE7
 
 ### Tipografía Oficial
 
@@ -82,5 +71,23 @@ Estilo: Neural-Cosmos. Red de hilos dorados sobre papel crema. SIN azul en esta 
 - 8 variantes aprobadas el 29/04/2026
 - Composición: símbolo solar + ARCANUM SOLAR en TT Ramillas MAYÚSCULAS + doble línea separadora
 - Fondo base oficial: #FFFDE7 (papel crema) — presente en 6 de 8 variantes
-- Las 2 excepciones de fondo oscuro: Abismo #1B2B41 (Astrología nocturna) y Cosmos #0D1117 (Cuántica)
-- TT Ramillas Initials: uso EXCLUSIVO en contenido Herbolaria/Tarot premium — NUNCA en el logo
+- La excepción de fondo oscuro vigente: Abismo #1B2B41 (Astrología nocturna). Cosmos #0D1117 (ex-Cuántica) queda documentado en `logo-variants-guide.md` como `Arcanum_Solar_Cosmos`, sin vertical de producto asociada.
+- TT Ramillas Initials: reservada para contenido premium/especial dentro de Astrología — caso de uso específico aún sin definir. NUNCA en el logo.
+
+### Estado real de assets (actualizado 2026-08-14)
+
+**Carpeta:** `assets/brand/logos/` (`svg/` y `png/`)
+
+- **Uso actual autorizado:** `Arcanum_Solar_Simbolo_*` (Black/Original/White, svg+png) — ícono/isotipo solo, sin texto. Renombrados desde el naming viejo "Código Solares" el 2026-08-14 (commit `0c0a340`).
+- Los 18 archivos viejos (`Horizontal_*`, `Secundario_*`, sin sufijo, naming "Logo Código Solares") fueron **eliminados** del repo en el mismo commit. Recuperables del historial de git si hiciera falta, pero no usar.
+- **Pendientes de exportar (no existen archivos aún):** las 8 variantes originales descritas en `logo-variants-guide.md` — `Arcanum_Solar_Original`, `Arcanum_Solar_Black`, `Arcanum_Solar_Verde`, `Arcanum_Solar_Rojo`, `Arcanum_Solar_Astro_Night`, `Arcanum_Solar_Astro_Day`, `Arcanum_Solar_Cosmos`, `Arcanum_Solar_Papel`. Las 8 siguen siendo válidas como paleta de marca (2-3 principales, el resto secundarias) — ninguna se descarta. La guía es la única referencia escrita del naming — no borrar ni mover.
+- El logotipo con el nombre "Arcanum Solar" (wordmark) se producirá más adelante y podrá aparecer solo o acompañado del isotipo según el contexto.
+
+## 7. Roadmap — Reestructuración de Identidad (iniciado 2026-08-14)
+
+1. ✅ Limpieza de carpetas completada (commit `0c0a340`, local, no pusheado): logos viejos eliminados, `Símbolo_*` renombrados a `Arcanum_Solar_Simbolo_*`, carpetas scaffold (`assets/fonts`, `assets/images`, `assets/logos`) eliminadas.
+2. 🔜 Inyectar design tokens en Figma vía Claude Code.
+3. 🔜 Checkpoint visual — revisar variables/estilos creados en Figma.
+4. 🔜 Exportar los 8 logos `Arcanum_Solar_*` según `logo-variants-guide.md`.
+5. 🔜 Producir el logotipo con el nombre "Arcanum Solar" (wordmark).
+6. 🔜 Iniciar construcción de componentes (Fase B/C del flujo original).

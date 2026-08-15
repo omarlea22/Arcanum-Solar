@@ -55,23 +55,6 @@
 :root {
 
   /* ----------------------------------------------------------
-     COLOR — Herbolaria Sagrada (Verde & Rojo)
-     ---------------------------------------------------------- */
-  --color-green-50:  #F1F6F2;
-  --color-green-100: #D0E1D4;
-  --color-green-300: #A3C1AA;
-  --color-green-500: #7A9461;
-  --color-green-700: #566A45;
-  --color-green-900: #2D3E2F;
-
-  --color-red-50:  #FEF5F5;
-  --color-red-100: #FCE8E8;
-  --color-red-300: #E89B9B;
-  --color-red-500: #A52A2A;
-  --color-red-700: #7D2020;
-  --color-red-900: #4F1414;
-
-  /* ----------------------------------------------------------
      COLOR — Astrología y Navegación (Azul Celestial)
      ---------------------------------------------------------- */
   --color-blue-50:  #F0F9FF;
@@ -80,16 +63,6 @@
   --color-blue-500: #4A90E2;
   --color-blue-700: #2C5A8E;
   --color-blue-950: #1B2B41;
-
-  /* ----------------------------------------------------------
-     COLOR — Sanación Cuántica (Dorado & Blanco Malla)
-     ---------------------------------------------------------- */
-  --color-gold-50:  #FFFDE7;
-  --color-gold-100: #FFF9C4;
-  --color-gold-300: #F9E79F;
-  --color-gold-500: #D4AF37;
-  --color-gold-700: #A6892C;
-  --color-gold-950: #7D6608;
 
   /* ----------------------------------------------------------
      COLOR — Neutros
@@ -121,9 +94,7 @@
      SOMBRAS
      REGLA: Nunca #000000. Usar sombra del área activa.
      ---------------------------------------------------------- */
-  --shadow-herbolaria: 0 4px 16px rgba(45, 62, 47, 0.15);
   --shadow-astrologia: 0 4px 16px rgba(27, 43, 65, 0.15);
-  --shadow-cuantica:   0 4px 16px rgba(125, 102, 8, 0.15);
   --shadow-bloom:      0 0 32px rgba(212, 175, 55, 0.20);
 
 }

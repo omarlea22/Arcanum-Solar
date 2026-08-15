@@ -18,5 +18,5 @@
 - Colors only via CSS variables from `src/styles/tokens.css`
 - Never use raw hex values in components
 - Background base: always `--color-paper`, never white or black
-- Shadows: use area-specific variables (`--shadow-herbolaria`, `--shadow-astrologia`, `--shadow-cuantica`)
-- Palettes must not mix across areas (Herbolaria, Astrología, Cuántica)
+- Shadows: use `--shadow-astrologia` (never `#000000`)
+- Single unified brand palette (Astrología) — no legacy Herbolaria/Cuántica tokens in new code

@@ -23,12 +23,9 @@
 ## Reglas de diseño inamovibles
 
 1. **Fondo base siempre:** `--color-paper` (`#FFFDE7`) — nunca blanco puro, nunca negro
-2. **Sombras:** NUNCA `#000000` — usar siempre la sombra del área activa
-   - Herbolaria → `--shadow-herbolaria`
-   - Astrología → `--shadow-astrologia`
-   - Cuántica → `--shadow-cuantica`
+2. **Sombras:** NUNCA `#000000` — usar siempre `--shadow-astrologia`
 3. **Parslay:** máximo 3 palabras en cualquier contexto, nunca en párrafos
-4. **Las tres paletas NO se mezclan entre áreas** — cada sección usa su sistema cromático propio
+4. **Paleta única de marca:** todo el proyecto usa el sistema cromático de Astrología (azul celestial) — no introducir colores ad-hoc ni reintroducir tokens de las paletas descartadas (Herbolaria/Cuántica)
 5. **Efecto Bloom:** usar `--shadow-bloom` para el aura detrás de símbolos y logos
 
 ---
@@ -69,8 +66,16 @@ arcanum-solar/
 
 ## Próximos pasos pendientes
 
-- [ ] Ejecutar `npm create vite@latest . -- --template react`
-- [ ] Instalar Tailwind CSS v4
-- [ ] Importar `tokens.css` en `main.jsx`
-- [ ] Redactar `specs/03-landing-hero.md`
-- [ ] Construir el componente Hero
+> Roadmap fusionado con `ARCANUM_CONTEXT.md` §7 (Reestructuración de Identidad, iniciado 2026-08-14)
+
+1. [x] Limpieza de carpetas del design system anterior — commit `0c0a340`: logos viejos ("Código Solares") eliminados, `Símbolo_*` renombrado a `Arcanum_Solar_Simbolo_*`, carpetas scaffold vacías (`assets/fonts`, `assets/images`, `assets/logos`) eliminadas
+2. [ ] Inyectar design tokens en Figma vía Claude Code
+3. [ ] Checkpoint visual — revisar variables/estilos creados en Figma
+4. [ ] Exportar los 8 logos `Arcanum_Solar_*` según `assets/brand/logos/logo-variants-guide.md`
+5. [ ] Producir el logotipo con el nombre "Arcanum Solar" (wordmark)
+6. [ ] Iniciar construcción de componentes (Fase B/C):
+   - [ ] Ejecutar `npm create vite@latest . -- --template react`
+   - [ ] Instalar Tailwind CSS v4
+   - [ ] Importar `tokens.css` en `main.jsx`
+   - [ ] Redactar `specs/03-landing-hero.md`
+   - [ ] Construir el componente Hero
